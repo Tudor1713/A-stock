@@ -61,12 +61,12 @@ A-stock 是给短线复盘用的 Windows 桌面软件。每个交易日收盘后
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/leaders.webp" alt="龙头脉络"><br><b>龙头脉络</b><br>龙头节点、亏钱面和高位核心，今天比昨天变好还是变差</td>
-    <td width="50%"><img src="docs/images/lhb.webp" alt="龙虎榜"><br><b>龙虎榜</b><br>机构、游资、沪深股通分开看，席位带近 30 日表现</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/night/leaders.webp"><img src="docs/images/leaders.webp" alt="龙头脉络"></picture><br><b>龙头脉络</b><br>龙头节点、亏钱面和高位核心，今天比昨天变好还是变差</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/night/lhb.webp"><img src="docs/images/lhb.webp" alt="龙虎榜"></picture><br><b>龙虎榜</b><br>机构、游资、沪深股通分开看，席位带近 30 日表现</td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/images/macro.webp" alt="资金环境"><br><b>资金环境</b><br>央行、信用、美债、汇率、场内资金，按影响加权成一个得分</td>
-    <td width="50%"><img src="docs/images/crowding.webp" alt="科技拥挤"><br><b>资金动向</b><br>宽基 ETF 申赎、题材资金、个股异动、科技拥挤度</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/night/macro.webp"><img src="docs/images/macro.webp" alt="资金环境"></picture><br><b>资金环境</b><br>央行、信用、美债、汇率、场内资金，按影响加权成一个得分</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/night/crowding.webp"><img src="docs/images/crowding.webp" alt="科技拥挤"></picture><br><b>资金动向</b><br>宽基 ETF 申赎、题材资金、个股异动、科技拥挤度</td>
   </tr>
 </table>
 
@@ -78,20 +78,19 @@ A-stock 是给短线复盘用的 Windows 桌面软件。每个交易日收盘后
 2. Windows 弹出蓝色窗口时，点「更多信息」→「仍要运行」。
 3. 打开就能用。历史行情随安装包附带，不用注册，也不用填 Key。
 
-| | |
-|---|---|
-| 系统 | Windows 10 / 11，64 位 |
-| 安装包 | 约 350 MB |
-| 安装后 | 约 860 MB |
+| 系统 | 安装包 | 安装后 |
+|---|---|---|
+| Windows 10 / 11，64 位 | 约 350 MB | 约 860 MB |
 
-## 每天怎么转
+## 每天的节奏
 
-| 时间 | 软件做什么 |
+| 时间 | 软件开着时 |
 |---|---|
 | 盘中 | 指数、报价、涨停、资讯实时取 |
 | 17:00 后 | 自动做收盘更新，约 15 分钟，算完存档一份 |
-| 当天没打开 | 下次打开时补上 |
-| 每个整点 | 给美股与暗盘拍一张快照，留 60 天 |
+| 每个整点 | 给美股与暗盘存一张快照，留 60 天 |
+
+当天没打开，收盘更新在下次打开时补上。
 
 ## 数据留在自己电脑上
 
