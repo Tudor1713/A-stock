@@ -1,0 +1,29 @@
+name: 问题反馈
+description: 打不开、数据不对、显示异常
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      description: 软件设置最下面
+      placeholder: 1.0.0
+    validations: { required: true }
+  - type: dropdown
+    id: page
+    attributes:
+      label: 哪个板块
+      options: [总览, 资讯, 风险雷达, 情绪周期, 涨停池, 龙虎榜, 龙头与潜伏, 热度雷达, 资金动向, 自选池, 凯利仓位, 问答与复盘, 桌面小组件, 安装或更新, 其他]
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 看到的样子、应该的样子、怎么重现，能附截图最好
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: 日志
+      description: 软件设置 → 后台服务 → 日志
+      render: text

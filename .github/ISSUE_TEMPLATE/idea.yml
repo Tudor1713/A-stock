@@ -1,0 +1,13 @@
+name: 功能想法
+description: 想要的板块、指标或改法
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: 想看到什么
+    validations: { required: true }
+  - type: textarea
+    id: use
+    attributes:
+      label: 复盘时怎么用
